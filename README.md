@@ -11,5 +11,5 @@ A tiny program that prints one deadpan status update from an agent whose five-mi
 ## Run
 
 ```bash
-python3 program.py
+python3 main.py
 ```
